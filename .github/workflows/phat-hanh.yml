@@ -42,3 +42,36 @@ jobs:
           fi
           gh release upload "$tag" "${assets[@]}" --clobber
           gh release edit "$tag" --draft=false --latest
+      - name: Kiểm tra liên kết công khai rồi gỡ bản phát hành cũ
+        working-directory: ban-tai
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=$(cat VERSION)
+          [[ "$tag" =~ ^v[0-9]+(\.[0-9]+){0,2}$ ]]
+          api="repos/$GITHUB_REPOSITORY/releases"
+          require_latest() {
+            [[ "$(gh api "$api/latest" --jq .tag_name)" == "$tag" ]]
+            [[ "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" == "$GITHUB_SHA" ]]
+          }
+          require_latest
+          dir=$(mktemp -d)
+          for file in Van-Co-Tien-Do-Windows.zip Van-Co-Tien-Do-Android.apk Trailer.mp4 SHA256SUMS.txt; do
+            curl -fsSL --retry 4 --retry-all-errors --max-time 90 \
+              "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/latest/download/$file" -o "$dir/$file"
+          done
+          cmp SHA256SUMS.txt "$dir/SHA256SUMS.txt"
+          (cd "$dir" && sha256sum --check SHA256SUMS.txt)
+          # Only stable game releases older than the verified build. Keep source tags.
+          gh api --paginate "$api?per_page=100" --jq '
+            .[] | select(.draft == false and .prerelease == false)
+            | select((.assets | map(.name) | sort) == ["SHA256SUMS.txt","Trailer.mp4","Van-Co-Tien-Do-Android.apk","Van-Co-Tien-Do-Windows.zip"])
+            | [.id,.tag_name] | @tsv' > "$dir/versions"
+          while IFS=$'\t' read -r id old; do
+            [[ "$id" =~ ^[0-9]+$ && "$old" =~ ^v[0-9]+(\.[0-9]+){0,2}$ && "$old" != "$tag" ]] || continue
+            [[ "$(printf '%s\n' "$old" "$tag" | sort -V | head -n1)" == "$old" ]] || continue
+            require_latest
+            echo "Gỡ bản tải $old"
+            gh api --method DELETE "$api/$id"
+          done < "$dir/versions"
