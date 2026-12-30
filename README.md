@@ -26,6 +26,16 @@ Từ Làng Đào Khê, chọn một trong năm hệ Kim, Mộc, Thủy, Hỏa v�
 
 Trên GitHub, hãy dùng hai nút tải bên trên. Mục **Code → Download ZIP** chỉ chứa trang giới thiệu.
 
+### V25.1 · Phản Kiếm
+
+Gặp boss trên bản đồ, nhìn **nút giày**. Nếu bạn đang trong vùng đỏ, một viền xanh sẽ dần khép lại.
+
+| 1 · Lướt lúc hiện **Né!** | 2 · Bấm lại lúc hiện **Phản** |
+|:---:|:---:|
+| ![Viền xanh trên nút Lướt](hinh/ne-chuan.png) | ![Nút Phản Kiếm màu vàng](hinh/phan-kiem.png) |
+
+Trên PC dùng **Shift** hoặc chuột phải. Bạn có 1,2 giây để đánh trả đúng boss vừa ra đòn. Tự săn không thực hiện thay bạn.
+
 ### Trong game
 
 | Làng Đào Khê | Long Môn |

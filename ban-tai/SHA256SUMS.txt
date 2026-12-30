@@ -1,3 +1,3 @@
-85cdf0c705ffba7beb97cce6db0958b6161b24a69b9efc380d8f62c589bcf86d  Van-Co-Tien-Do-Windows.zip
-803513f23acc7f35c33c5006a0a10f86c5ddbbba2350446fa2c3ad929df0ce85  Van-Co-Tien-Do-Android.apk
+395335b1694b3bccadc90bf147f3c7ff022adb766a3d49f94ea2e6b318336be8  Van-Co-Tien-Do-Windows.zip
+efffb97b916d202902960e64f5c79d61a1507c4b4358e6124bc60b5e9e1be854  Van-Co-Tien-Do-Android.apk
 27a25001161488e54e34b06061412ac94f42d8f4a7402d663e0ba453a69435f0  Trailer.mp4
