@@ -1,0 +1,44 @@
+name: Phát hành game
+on:
+  push:
+    branches: [main]
+    paths: ['ban-tai/VERSION']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: phat-hanh
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Iros98/Van-Co-Tien-Do'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          persist-credentials: false
+      - name: Kiểm tra hai gói và trailer
+        working-directory: ban-tai
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS.txt
+          unzip -tq Van-Co-Tien-Do-Windows.zip
+          unzip -tq Van-Co-Tien-Do-Android.apk
+      - name: Đăng bản tải đã kiểm tra
+        working-directory: ban-tai
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=$(cat VERSION)
+          [[ "$tag" =~ ^v[0-9]+(\.[0-9]+){0,2}$ ]]
+          assets=(Van-Co-Tien-Do-Windows.zip Van-Co-Tien-Do-Android.apk Trailer.mp4 SHA256SUMS.txt)
+          if gh release view "$tag" --json isDraft > "$RUNNER_TEMP/state.json"; then
+            jq -e '.isDraft == true' "$RUNNER_TEMP/state.json" >/dev/null || exit 0
+          else
+            gh release create "$tag" --target "$GITHUB_SHA" --draft --title "Vạn Cổ Tiên Đồ $tag" -F GHI-CHU.md
+          fi
+          gh release upload "$tag" "${assets[@]}" --clobber
+          gh release edit "$tag" --draft=false --latest
