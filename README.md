@@ -26,6 +26,14 @@ Từ Làng Đào Khê, chọn một trong năm hệ Kim, Mộc, Thủy, Hỏa v�
 
 Trên GitHub, hãy dùng hai nút tải bên trên. Mục **Code → Download ZIP** chỉ chứa trang giới thiệu.
 
+### V25.2 · Vô Cực Đài
+
+Từ **Độ Kiếp**, vào **Tháp → Vô Cực Đài**. Chỉ một Vô Cực Đạo Quân với 16.200 sinh lực và 180 giây giao đấu. Bạn có **4 hộ ấn** cho cả trận. Mỗi đợt né sai mất tối đa một ấn. Vỡ cả bốn là thua dù còn máu. Khi còn 20%, hãy né đợt đầu rồi chạy vào vòng xanh.
+
+| Sáu pha của Đạo Quân | Trận đấu trên Vô Cực Đài |
+|:---:|:---:|
+| ![Mốc máu và phần thưởng](hinh/vo-cuc-dai.jpg) | ![Đối đầu Đạo Quân](hinh/dao-quan.jpg) |
+
 ### V25.1 · Phản Kiếm
 
 Gặp boss trên bản đồ, nhìn **nút giày**. Nếu bạn đang trong vùng đỏ, một viền xanh sẽ dần khép lại.
