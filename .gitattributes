@@ -1,0 +1,2 @@
+ban-tai/*.zip filter=lfs diff=lfs merge=lfs -text
+ban-tai/*.apk filter=lfs diff=lfs merge=lfs -text
