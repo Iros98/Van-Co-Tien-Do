@@ -26,15 +26,21 @@ Từ Làng Đào Khê, chọn một trong năm hệ Kim, Mộc, Thủy, Hỏa v�
 
 Trên GitHub, hãy dùng hai nút tải bên trên. Mục **Code → Download ZIP** chỉ chứa trang giới thiệu.
 
-### V25.2.1 · Vô Cực Đài
+### V25.2.2 · Ngũ Hành Quy Nhất
 
-Từ **Độ Kiếp**, mở **Tháp → Vô Cực Đài**. Bạn có 180 giây để hạ Vô Cực Đạo Quân với **54.000 sinh lực**. Vỡ cả 3 hộ ấn là thua, kể cả khi còn đầy máu.
+**Tiện ích → Tháp → Vô Cực Đài** mở ở Độ Kiếp. Hạ Vô Cực Đạo Quân trong 180 giây. Bạn có 3 hộ ấn. Mỗi đợt né sai mất tối đa một ấn, kể cả khi khiên đỡ hết sát thương. Bình xanh hồi 60 linh lực, chờ 6 giây, dùng riêng với bình máu.
 
-Né trọn 4 đợt mỗi pha, riêng pha cuối cần 6 đợt. Khi thanh máu báo khóa, hãy nhìn số đợt còn thiếu. Boss sẽ nhắm vào vị trí mới của bạn sau chiêu chính. Ở 20% máu, hãy né đòn đầu, vào vòng xanh đúng lúc rồi lập tức thoát khỏi vùng truy kích.
+Ở 20% máu, mỗi chuỗi kết hợp cả năm hệ. Chạy chéo qua trận kiếm Kim và rễ Mộc. Chọn phần xanh trong mắt nước Thủy, tránh phía có lửa. Coi chừng Thổ đánh bồi vào vị trí mới. Hai cặp đầu đảo thứ tự sau mỗi chuỗi.
 
-| Sáu pha của Đạo Quân | Trận đấu trên Vô Cực Đài |
+| Sáu pha của Đạo Quân | Thủy và Hỏa |
 |:---:|:---:|
-| ![Mốc máu và phần thưởng](hinh/vo-cuc-dai.jpg) | ![Đối đầu Đạo Quân](hinh/dao-quan.jpg) |
+| ![Mốc máu và phần thưởng](hinh/vo-cuc-dai.jpg) | ![Chọn phần an toàn trong mắt nước](hinh/dao-quan.jpg) |
+
+### Thành tựu Thần thoại · Vô Cực Thiên Tôn
+
+Hạ Đạo Quân sau khi vượt Ngũ Hành Quy Nhất để mở huy hiệu và khung tên. Mở **Thành tựu → Tu luyện → Vô Cực Thiên Tôn** để đeo danh hiệu hoặc xem lại lễ vinh danh.
+
+![Lễ vinh danh Vô Cực Thiên Tôn](hinh/thien-ton.jpg)
 
 ### V25.1 · Phản Kiếm
 
